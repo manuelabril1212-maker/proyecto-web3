@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://images.seeklogo.com/logo-png/33/2/formula-1-logo-png_seeklogo-330361.png" rel="icon" type="image/png" sizes="16x16">
+    <meta name="author" content="Manuel Abril">
+    <meta name="keywords" content="Fórmula 1, F1, downforce, efecto suelo, aerodinámica, alerones, fuerza centrípeta, Escuderías, Neumáticos, DRS">
+    <!-- Enlazamos el archivo html con el archivo css para darle estilos -->
+    <link rel="stylesheet" href="estilosproyecto3.css">
+    <script src="script.js" defer></script>
+    <title>Física en la Fórmula 1</title>
+    <noscript>
+      <link href="estilosAlternativos.css" rel="stylesheet">
+    </noscript>
+  </head>
+  <body>
+    <div class="temporizador">
+      <p><b>Temporizador</b></p>
+      <p>Segundos transcurridos: <span id="temporizador">0</span></p>
+    </div>
+    <!-- Elemento noscript por si no se puede ejecutar JavaScript -->
+    <noscript>Tu navegador no dispone de JavaScript</noscript>
+    <header>
+      <!-- Le damos a cada título un nombre para luego darle sus estilos en el css -->
+      <div>
+        <h1 class="Encabezado">Física en la Fórmula 1</h1>
+        <div class="saludador">
+          <input type="text" id="nombre" class="campo-nombre" placeholder="Escribe tu nombre" aria-label="Tu nombre">
+          <button id="mi-boton" class="boton">saludar</button>
+        </div>
+        <p id="saludo" class="saludo"></p>
+      </div>
+      <!-- Introducción a la página -->
+      <p class="introduction">En esta página encontrarás explicaciones técnicas y detalladas sobre los principios físicos utilizados en la categoría reina del automovilismo para hacer a los monoplazas lo más rápidos posible.</p>
+      <!-- Índice con hipervínculos a la propia página -->
+      <!-- Le damos a cada hipervínculo la clase "hipervinculo" para luego añadirles sus estilos en el archivo css -->
+      <h2 class="Index">Índice</h2>
+      <ul>
+        <li><a href="#Aerodinamica_y_Conceptos_Aerodinamicos" class="hipervinculo">Aerodinámica</a></li>
+        <li><a href="#Dinamica_y_Fuerzas_de_Movimiento" class="hipervinculo">Dinámica y Fuerzas</a></li>
+        <li><a href="#Contacto" class="hipervinculo">Contacta</a></li>
+      </ul>
+    </header>
+
+    <main>
+    <h2 id="Aerodinamica_y_Conceptos_Aerodinamicos" class="Aerodinamica">Aerodinámica y Conceptos Aerodinámicos</h2>
+    <p>
+      La aerodinámica es el arte invisible que define el rendimiento extremo de un monoplaza de Fórmula 1, transformando el aire en una herramienta de precisión para desafiar los límites de la física. A diferencia de la aviación comercial, que busca elevarse aprovechando la sustentación, la ingeniería de la máxima categoría utiliza las leyes del flujo de aire para lograr el efecto opuesto: generar una inmensa fuerza descendente o downforce que "pega" el coche al asfalto y permite trazar curvas a velocidades imposibles para cualquier otro vehículo.
+    </p>
+    <p>
+      En este apartado exploraremos cómo los ingenieros manipulan milimétricamente las corrientes de aire a través de superficies complejas, túneles Venturi y alerones dinámicos. Descubrirás el delicado equilibrio entre la adherencia en curva y la resistencia al avance (drag), comprendiendo los secretos tecnológicos que convierten la velocidad del viento en la clave definitiva para la victoria en la pista.
+    </p>
+    <div class="enlaces">
+      <!-- Enlaces a distintas páginas web con más información sobre aerodinámica -->
+      <p>En los siguientes enlaces puedes encontrar información más detallada sobre aerodinámica:</p>
+      <ul>
+        <li><a href="https://www.redbull.com/es-es/formula-uno-carga-resistencia-aerodinamica-alerones-historia" target="_blank" class="enlace">Ir a la web de Red Bull</a></li>
+        <li><a href="https://es.motorsport.com/f1/news/explicacion-como-funciona-aerodinamica-activa-que-es/10793685" target="_blank" class="enlace">Motorsport: Aerodinámica activa</a></li>
+        <li><a href="https://www.aerodinamicaf1.com/teoria/" target="_blank" class="enlace">Aerodinámica.F1</a></li>
+        <li><a href="https://lebalap.academy/f1/aerodinamica/" target="_blank" class="enlace">AERODINÁMICA en F1: ¿Qué es y para qué sirve?</a></li>
+      </ul>
+    </div>
+    <h3 class="conceptos-aerodinamicos">Conceptos aerodinámicos</h3>
+    <ol>
+      <li>
+        <h4 class="downforce">¿Qué es el downforce y para qué sirve?</h4>
+        <p>El downforce o carga aerodinámica es una fuerza invisible que funciona como un avión volando al revés: en lugar de usar el aire para levantarse y volar, los alerones y la carrocería de un monoplaza canalizan el viento para empujar el coche violentamente hacia el suelo a medida que gana velocidad. Al presionar el vehículo contra el asfalto, las llantas consiguen un agarre brutal a la pista, lo que permite a los pilotos tomar curvas extremadamente cerradas a velocidades increíbles sin derrapar ni salir despedidos.</p>
+        <!-- Imagen insertada mediante vínculo -->
+        <!-- Le añado a cada imagen class="imagen" para luego darle sus estilos en el archivo css -->
+        <img src="https://tecnicaf1.wordpress.com/wp-content/uploads/2011/12/img_01.jpg" alt="Explicación Downforce" width="300" class="imagen" id="imagen-downforce">
+      </li>
+      <li>
+        <h4 class="coanda">Efecto Coanda</h4>
+        <p>El efecto Coanda es la tendencia de un fluido a adherirse a una superficie curva en lugar de seguir en línea recta.</p>
+        <img src="https://www.graining.es/wp-content/uploads/2022/09/11.png" alt="Efecto Coanda" width="350" class="imagen">
+        <p>En la Fórmula 1, un ejemplo clásico fue el uso de escapes diseñados para que los gases calientes se pegaran a una rampa curva en la carrocería y fluyeran hacia el difusor, aumentando la carga aerodinámica:</p>
+        <img src="https://www.formulaf1.es/wp-content/uploads/2012/10/Nueva-imagen3.jpg" alt="Escapes y difusor F1" width="350" class="imagen">
+      </li>
+      <li>
+        <h4 class="Bernulli">Principio de Bernoulli (aplicado al efecto suelo)</h4>
+        <p>El principio de Bernoulli establece que, dentro de un flujo continuo de fluido, la velocidad y la presión son inversamente proporcionales: cuanto más rápido se desplaza el aire, menor es la presión que ejerce sobre las superficies que lo rodean:</p>
+        <img src="https://services.meteored.com/img/article/el-principio-de-bernoulli-el-efecto-venturi-y-la-intensificacion-del-viento-1754124154204_1280.jpg" alt="Principio de Bernoulli" width="400" class="imagen">
+        <!-- Vídeo ilustrativo 3D -->
+        <p><a href="https://www.dailymotion.com/video/x8ha3aj" target="_blank" class="enlace">Vídeo explicativo 3D</a></p>
+        <p>En la Fórmula 1, este fenómeno se aplica en el efecto suelo canalizando el aire por debajo del monoplaza a través de túneles Venturi que se estrechan en la zona central. Al reducirse el espacio, el aire se ve obligado a acelerar drásticamente, lo que desploma la presión atmosférica en el fondo del chasis; esta diferencia respecto a la alta presión que empuja desde la parte superior genera un potente efecto de succión que "pega" el coche al asfalto, proporcionando una enorme carga aerodinámica para trazar curvas a gran velocidad con mínima resistencia al avance.</p>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDTwfPxuB2Zd8gERrsubybKS95Nuc0NiklF4pKNspRK3Hz-PLMXECGU5nP&amp;s=10" alt="Efecto suelo" width="400" class="imagen">
+        <div class="video-soporte">
+          <p>Vídeo soporte visual:</p>
+          <p><a href="https://airshaper.storage.googleapis.com/website/video/f1-challenge.mp4" target="_blank" class="enlace">Recreación 3D efecto suelo</a></p>
+        </div>
+      </li>
+    </ol>
+
+    <h2 id="Dinamica_y_Fuerzas_de_Movimiento" class="Dinamica">Dinámica y Fuerzas de Movimiento</h2>
+
+    <h3 class="agarre">Fuerzas de agarre</h3>
+    <p>En la Fórmula 1 el objetivo es ir lo más rápido posible en las curvas, y para ello es necesario aumentar la fuerza centrípeta todo lo posible. Por eso los vehículos deben adaptarse a las condiciones de la pista y a la estrategia a seguir en cada circuito; de ahí nacen los tipos de neumáticos, que son:</p>
+
+    <h4 class="slicks">Neumáticos de seco (Slicks)</h4>
+    <ul>
+      <li>
+        <div>
+          <b class="blandos">Blandos</b> (banda color rojo): Estos neumáticos proporcionan un agarre en seco muy bueno, pero debido a su compuesto se gastan con mayor rapidez que los otros y es necesario cambiarlos con mayor frecuencia.
+          <img src="https://soymotor.com/sites/default/files/usuarios/redaccion/portal/avazquez/neumatico-blando-2022-soymotor.jpg" alt="Neumático blando" class="imagen">
+        </div>
+      </li>
+      <li>
+        <div>
+          <b class="medios">Medios</b> (banda color amarillo): Proporcionan un agarre mediocre pero con una duración más competente.
+          <img src="https://soymotor.com/sites/default/files/usuarios/redaccion/portal/avazquez/neumatico-medio-pirelli-2022-soymotor.jpg" alt="Neumático medio" class="imagen">
+        </div>
+      </li>
+      <li>
+        <div>
+          <b class="duros">Duros</b> (banda color blanco): Proporcionan una peor adherencia pero mantienen su rendimiento durante muchas más vueltas que los anteriores.
+          <img src="https://soymotor.com/sites/default/files/usuarios/redaccion/portal/avazquez/neumatico-duro-2022-soymotor.jpg" alt="Neumático duro" class="imagen">
+        </div>
+      </li>
+    </ul>
+
+    <h4 class="wet">Neumáticos de mojado</h4>
+    <ul>
+      <li>
+        <div>
+          <b class="Intermedio">Intermedios</b> (color verde): Estos neumáticos son la mejor opción en caso de una lluvia leve.
+          <img src="https://soymotor.com/sites/default/files/usuarios/redaccion/portal/avazquez/neumatico-intermedio-2022-soymotor.jpg" alt="Neumático intermedio" class="imagen">
+        </div>
+      </li>
+      <li>
+        <div>
+          <b class="lluvia">Lluvia extrema</b> (color azul): Estos neumáticos son los que se utilizan en caso de que la pista esté muy mojada; sus ranuras hacen que el agua salga hacia los lados, siendo capaces de evacuar hasta 80 litros de agua por segundo.
+          <img src="https://soymotor.com/sites/default/files/usuarios/redaccion/portal/avazquez/pirelli-lluvia-extrema-2022-soymotor.jpg" alt="Neumático de lluvia extrema" class="imagen">
+        </div>
+      </li>
+    </ul>
+
+    <h3 class="frenos">Frenada</h3>
+    <img src="https://cdn.motorsport.com/images/mgl/24vwvoN6/s900/mercedes-w15-brake-drum-detail.webp" alt="Freno de un Fórmula 1" class="imagen">
+    <p>
+      Los frenos de un Fórmula 1 detienen el coche transformando su enorme energía cinética en calor mediante el rozamiento. Al pisar el pedal, un sistema hidráulico aprieta unas pastillas contra unos discos que giran con las ruedas, generando una fricción tan intensa que los pone al rojo vivo, alcanzando hasta 1.000 °C. Para soportar estas temperaturas sin derretirse, los discos y pastillas están fabricados con fibra de carbono reforzada, un material ligero que frena mejor cuanto más caliente está y que cuenta con más de mil agujeros diminutos para refrigerarse con el paso del aire.
+    </p>
+    <p>
+      Además de la fricción mecánica, los monoplazas modernos combinan este sistema con un freno regenerativo en el eje trasero (llamado MGU-K), que actúa como un generador eléctrico que frena las ruedas mientras convierte parte de esa energía de movimiento en electricidad para la batería, todo coordinado por un ordenador (brake-by-wire). A esto se suma el papel clave de la aerodinámica, ya que los alerones empujan el coche contra el suelo para darle un agarre extremo que evita que las ruedas patinen, mientras la propia resistencia del aire ayuda a frenar el monoplaza en cuanto el piloto deja de acelerar.
+    </p>
+    <ul class="lista-enlaces">
+      <li><a href="https://sketchfab.com/3d-models/formula-one-f1-car-brake-system-a486158ad159436fbc4aaa4ad40dd224" target="_blank" class="enlace">Freno F1 3D</a></li>
+      <li><a href="https://www.mundodeportivo.com/videos/motor/20220315/1001767625/asi-funciona-nuevo-sistema-frenado-f1.html" target="_blank" class="enlace">Vídeo explicativo</a></li>
+    </ul>
+    </main>
+
+    <div class="oculto">
+      <!-- Imagen para dar a entender que la página está en construcción y que continuará más adelante; ahora la oculto por si más adelante vuelvo a avanzar con ella -->
+      <p id="Pagina_en_construccion">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/SITIO-EN-CONSTRUCCION.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" alt="Página en construcción" width="500">
+      </p>
+    </div>
+
+    <footer class="informacion">
+      <!-- Contactar con el autor de la página e información sobre mí -->
+      <p id="Contacto">Contacta: <a href="mailto:manuel.abrcab@educa.jcyl.es" class="correo">Enviar correo</a></p>
+      <p>Manuel Abril: Estudiante de 2º de Bachillerato e interesado por la física.
+      Con experiencia en fontanería y en monitor de campamento de verano para niños de entre 8 y 14 años.</p>
+    </footer>
+  </body>
+</html>
